@@ -1,0 +1,11 @@
+engine:
+  queueSize: 10
+  workerCount: 3
+  inputFile: sample-data/input.csv
+
+sinks:
+  - name: SINK-A
+    rateLimit: 2
+  - name: SINK-B
+    rateLimit: 1
+
